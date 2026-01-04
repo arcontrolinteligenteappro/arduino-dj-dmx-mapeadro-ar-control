@@ -1,0 +1,5 @@
+{
+  "name": "Arduino DJ & DMX Mastermind",
+  "description": "A high-performance coding assistant specifically designed for Arduino Uno projects involving DJ sound systems, MIDI controllers, and DMX512 lighting shows. Generate, optimize, and visualize your stage hardware code with Gemini-3-Pro.",
+  "requestFramePermissions": []
+}
